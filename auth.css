@@ -1,0 +1,171 @@
+/* 🌐 ROOT */
+:root{
+  --main-color: #7c6cff;
+  --secondary: #a18bff;
+  --glass: rgba(255,255,255,0.15);
+  --border: rgba(255,255,255,0.2);
+  --text: #ffffff;
+}
+
+/* RESET */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* 🌌 BODY BACKGROUND */
+body{
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  background:
+    linear-gradient(rgba(20,20,40,0.7), rgba(20,20,40,0.7)),
+    url("digital-bg.jpg") center/cover no-repeat;
+
+  color: var(--text);
+}
+
+/* 🧊 HEADER */
+header{
+  padding: 20px;
+  text-align: center;
+
+  background: transparent;
+}
+
+.logo{
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.logo span{
+  color: var(--main-color);
+}
+
+/* ================= CONTAINER ================= */
+
+.auth-container{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url(img/oedx.png) center/cover no-repeat;
+}
+
+/* ================= GLASS CARD ================= */
+
+.auth-card{
+  width: 350px;
+  padding: 30px;
+  border-radius: 20px;
+
+  background: var(--glass);
+  backdrop-filter: blur(20px);
+
+  border: 1px solid var(--border);
+
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+/* ================= FORMS ================= */
+
+.form{
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.3s;
+}
+
+.form.active{
+  display: flex;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================= TEXT ================= */
+
+.form h1{
+  font-size: 1.8rem;
+}
+
+.form p{
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* ================= INPUT ================= */
+
+input{
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+
+  background: rgba(255,255,255,0.2);
+  color: rgb(32, 27, 27);
+}
+
+input::placeholder{
+  color: rgba(255,255,255,0.7);
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+  margin-top: 10px;
+  padding: 12px;
+
+  border: none;
+  border-radius: 25px;
+
+  background: linear-gradient(135deg,var(--main-color),var(--secondary));
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover{
+  transform: scale(1.05);
+}
+
+/* ================= LINKS ================= */
+
+.links{
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+}
+
+.links span{
+  cursor: pointer;
+  color: #cfcfff;
+  transition: 0.3s;
+}
+
+.links span:hover{
+  color: white;
+  text-decoration: underline;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 480px){
+
+  .auth-card{
+    width: 90%;
+    padding: 20px;
+  }
+
+  .form h1{
+    font-size: 1.5rem;
+  }
+}
