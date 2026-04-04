@@ -64,3 +64,24 @@ function renderProjects(){
 }
 
 renderProjects();
+
+id="fnt002"
+const token = localStorage.getItem("token");
+
+if(!token){
+  window.location.href = "auth.html";
+}
+
+// FETCH PROJECTS
+async function loadProjects(){
+  const res = await fetch("http://localhost:5000/api/projects",{
+    headers:{
+      Authorization: token
+    }
+  });
+
+  const data = await res.json();
+  console.log(data);
+}
+
+loadProjects();
