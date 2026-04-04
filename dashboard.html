@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | OEDX</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="dashboard-nav">
+  <h2>OEDX Dashboard</h2>
+
+  <div class="nav-right">
+    <span id="username">User</span>
+    <button onclick="logout()">Logout</button>
+  </div>
+</header>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <ul>
+    <li class="active">🏠 Overview</li>
+    <li>💼 Projects</li>
+    <li>⚙️ Settings</li>
+  </ul>
+</aside>
+
+<!-- MAIN -->
+<main class="dashboard-main">
+
+  <section class="cards">
+
+    <div class="card">
+      <h3>Total Projects</h3>
+      <p id="totalProjects">0</p>
+    </div>
+
+    <div class="card">
+      <h3>Active Tasks</h3>
+      <p>--</p>
+    </div>
+
+    <div class="card">
+      <h3>Messages</h3>
+      <p>--</p>
+    </div>
+
+  </section>
+
+  <section class="add-project">
+
+    <h3>Add New Project</h3>
+
+    <input type="text" id="projectName" placeholder="Project name">
+    <button onclick="addProject()">Add</button>
+
+  </section>
+
+  <section class="project-list" id="projectList"></section>
+
+
+  <section class="welcome">
+    <h2>Welcome back 👋</h2>
+    <p>You are now inside your dashboard.</p>
+  </section>
+
+</main>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

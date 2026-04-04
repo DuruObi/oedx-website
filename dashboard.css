@@ -1,0 +1,120 @@
+/* ROOT */
+:root{
+  --main: #7c6cff;
+  --glass: rgba(255,255,255,0.1);
+  --border: rgba(255,255,255,0.2);
+  --text: #fff;
+}
+
+/* BODY */
+body{
+  margin: 0;
+  font-family: sans-serif;
+  color: var(--text);
+
+  background:
+    linear-gradient(rgba(20,20,40,0.8), rgba(20,20,40,0.8)),
+    url("images/bg.jpg") center/cover no-repeat;
+}
+
+/* NAV */
+.dashboard-nav{
+  position: fixed;
+  top: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 30px;
+
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+}
+
+/* SIDEBAR */
+.sidebar{
+  position: fixed;
+  top: 60px;
+  left: 0;
+  width: 200px;
+  height: 100%;
+
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+}
+
+.sidebar ul{
+  list-style: none;
+  padding: 20px;
+}
+
+.sidebar li{
+  margin: 15px 0;
+  cursor: pointer;
+}
+
+.sidebar .active{
+  color: var(--main);
+}
+
+/* MAIN */
+.dashboard-main{
+  margin-left: 200px;
+  margin-top: 80px;
+  padding: 20px;
+}
+
+/* CARDS */
+.cards{
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 20px;
+}
+
+.card{
+  padding: 20px;
+  border-radius: 15px;
+
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid var(--border);
+}
+
+/* WELCOME */
+.welcome{
+  margin-top: 30px;
+}
+
+/* ADD PROJECT */
+.add-project{
+  margin-top: 30px;
+  display: flex;
+  gap: 10px;
+}
+
+.add-project input{
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.add-project button{
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: var(--main);
+  color: white;
+  cursor: pointer;
+}
+
+/* PROJECT LIST */
+.project-list{
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+  gap: 15px;
+}
